@@ -165,7 +165,11 @@ function App() {
   };
   const modules = config?.app?.modules || [];
   const activeMod = modules.find((m) => m.key === activeModule);
+
+  // Donde muestres las cookies, añade este contexto:
   const allCookies = getAllSsCookies();
+// Nota: ss_token NO aparece aquí porque es HttpOnly (seguridad ✅)
+// Solo ss_tenant es visible desde JavaScript
 
   return (
     <div

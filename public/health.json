@@ -1,0 +1,6 @@
+{
+  "status": "OK",
+  "service": "ss-panel",
+  "version": "0.0.0",
+  "runtime": "react-spa-static"
+}
